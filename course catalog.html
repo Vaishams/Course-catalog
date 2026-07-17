@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Course Catalog</title>
+    <!--
+    <style>
+      /* Coding Question 2: Responsive Frontend Course Catalog
+
+      Write your CSS below.
+      Do not change the HTML structure or class names.
+      Follow the listed requirements. Pixel-perfect matching is not required.
+    */
+
+      /* 1. CSS variables */
+      :root {
+      }
+
+      /* 2. Base styles */
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+      }
+
+      /* 3. Page layout */
+      .page {
+      }
+
+      /* 4. Section heading and description */
+      .courses-section {
+        text-align: center;
+      }
+
+      .section-title {
+      }
+
+      .section-description {
+      }
+
+      /* 5. Course grid */
+      .courses-grid {
+      }
+
+      /* 6. Course card */
+      .course-card {
+      }
+
+      /* 7. Thumbnail blocks */
+      .course-thumbnail {
+      }
+
+      .thumbnail-html {
+      }
+
+      .thumbnail-css {
+      }
+
+      .thumbnail-flex {
+      }
+
+      .thumbnail-grid {
+      }
+
+      .thumbnail-rwd {
+      }
+
+      .thumbnail-debug {
+      }
+
+      /* 8. Card text */
+      .course-title {
+      }
+
+      .course-description {
+      }
+
+      /* 9. Meta row */
+      .course-meta {
+      }
+
+      .course-meta-item {
+        display: flex;
+        align-items: center;
+      }
+
+      .course-icon {
+        display: inline-flex;
+      }
+
+      /* 10. CTA button */
+      .course-button {
+      }
+
+      /* 11. Responsive layout */
+    </style>
+-->
+  </head>
+  <body>
+    <main class="page">
+      <section class="courses-section">
+        <h1 class="section-title">Explore Frontend Courses</h1>
+        <p class="section-description">
+          Choose a course and start building strong frontend foundations.
+        </p>
+
+        <div class="courses-grid">
+          <article class="course-card">
+            <div class="course-thumbnail thumbnail-html">HTML</div>
+            <h2 class="course-title">HTML Basics</h2>
+            <p class="course-description">
+              Learn the building blocks of the web and create your first
+              webpage.
+            </p>
+            <div class="course-meta">
+              <span class="course-meta-item">
+                <span class="course-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="9"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <path
+                      d="M12 7v5l3 2"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+                <span>2.5 hours</span>
+              </span>
+              <span class="course-meta-item">
+                <span class="course-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <rect
+                      x="5"
+                      y="11"
+                      width="3"
+                      height="8"
+                      rx="1"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <rect
+                      x="11"
+                      y="7"
+                      width="3"
+                      height="12"
+                      rx="1"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <rect
+                      x="17"
+                      y="4"
+                      width="3"
+                      height="15"
+                      rx="1"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                  </svg>
+                </span>
+                <span>Beginner</span>
+              </span>
+            </div>
+            <a href="#" class="course-button">Start Learning</a>
+          </article>
+
+          <article class="course-card">
+            <div class="course-thumbnail thumbnail-css">CSS</div>
+            <h2 class="course-title">CSS Foundations</h2>
+            <p class="course-description">
+              Master CSS concepts and style beautiful, modern websites.
+            </p>
+            <div class="course-meta">
+              <span class="course-meta-item">
+                <span class="course-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="9"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <path
+                      d="M12 7v5l3 2"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+                <span>3 hours</span>
+              </span>
+              <span class="course-meta-item">
+                <span class="course-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <rect
+                      x="5"
+                      y="11"
+                      width="3"
+                      height="8"
+                      rx="1"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <rect
+                      x="11"
+                      y="7"
+                      width="3"
+                      height="12"
+                      rx="1"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <rect
+                      x="17"
+                      y="4"
+                      width="3"
+                      height="15"
+                      rx="1"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                  </svg>
+                </span>
+                <span>Beginner</span>
+              </span>
+            </div>
+            <a href="#" class="course-button">Start Learning</a>
+          </article>
+
+          <article class="course-card">
+            <div class="course-thumbnail thumbnail-flex">FLEX</div>
+            <h2 class="course-title">Flexbox Layouts</h2>
+            <p class="course-description">
+              Build flexible one-dimensional layouts with ease using Flexbox.
+            </p>
+            <div class="course-meta">
+              <span class="course-meta-item">
+                <span class="course-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="9"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <path
+                      d="M12 7v5l3 2"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+                <span>2 hours</span>
+              </span>
+              <span class="course-meta-item">
+                <span class="course-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <rect
+                      x="5"
+                      y="11"
+                      width="3"
+                      height="8"
+                      rx="1"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <rect
+                      x="11"
+                      y="7"
+                      width="3"
+                      height="12"
+                      rx="1"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <rect
+                      x="17"
+                      y="4"
+                      width="3"
+                      height="15"
+                      rx="1"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                  </svg>
+                </span>
+                <span>Intermediate</span>
+              </span>
+            </div>
+            <a href="#" class="course-button">Start Learning</a>
+          </article>
+
+          <article class="course-card">
+            <div class="course-thumbnail thumbnail-grid">GRID</div>
+            <h2 class="course-title">CSS Grid</h2>
+            <p class="course-description">
+              Create powerful two-dimensional layouts with CSS Grid.
+            </p>
+            <div class="course-meta">
+              <span class="course-meta-item">
+                <span class="course-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="9"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <path
+                      d="M12 7v5l3 2"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+                <span>3 hours</span>
+              </span>
+              <span class="course-meta-item">
+                <span class="course-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <rect
+                      x="5"
+                      y="11"
+                      width="3"
+                      height="8"
+                      rx="1"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <rect
+                      x="11"
+                      y="7"
+                      width="3"
+                      height="12"
+                      rx="1"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <rect
+                      x="17"
+                      y="4"
+                      width="3"
+                      height="15"
+                      rx="1"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                  </svg>
+                </span>
+                <span>Intermediate</span>
+              </span>
+            </div>
+            <a href="#" class="course-button">Start Learning</a>
+          </article>
+
+          <article class="course-card">
+            <div class="course-thumbnail thumbnail-rwd">RWD</div>
+            <h2 class="course-title">Responsive Design</h2>
+            <p class="course-description">
+              Make websites look great on all devices with responsive design.
+            </p>
+            <div class="course-meta">
+              <span class="course-meta-item">
+                <span class="course-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="9"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <path
+                      d="M12 7v5l3 2"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+                <span>2.5 hours</span>
+              </span>
+              <span class="course-meta-item">
+                <span class="course-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <rect
+                      x="5"
+                      y="11"
+                      width="3"
+                      height="8"
+                      rx="1"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <rect
+                      x="11"
+                      y="7"
+                      width="3"
+                      height="12"
+                      rx="1"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <rect
+                      x="17"
+                      y="4"
+                      width="3"
+                      height="15"
+                      rx="1"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                  </svg>
+                </span>
+                <span>Intermediate</span>
+              </span>
+            </div>
+            <a href="#" class="course-button">Start Learning</a>
+          </article>
+
+          <article class="course-card">
+            <div class="course-thumbnail thumbnail-debug">DEBUG</div>
+            <h2 class="course-title">UI Debugging</h2>
+            <p class="course-description">
+              Find, fix, and prevent UI issues like a pro developer.
+            </p>
+            <div class="course-meta">
+              <span class="course-meta-item">
+                <span class="course-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="9"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <path
+                      d="M12 7v5l3 2"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+                <span>2 hours</span>
+              </span>
+              <span class="course-meta-item">
+                <span class="course-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <rect
+                      x="5"
+                      y="11"
+                      width="3"
+                      height="8"
+                      rx="1"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <rect
+                      x="11"
+                      y="7"
+                      width="3"
+                      height="12"
+                      rx="1"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <rect
+                      x="17"
+                      y="4"
+                      width="3"
+                      height="15"
+                      rx="1"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                  </svg>
+                </span>
+                <span>Advanced</span>
+              </span>
+            </div>
+            <a href="#" class="course-button">Start Learning</a>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
